@@ -1,0 +1,292 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Mitr", sans-serif;
+}
+
+/* พื้นหลัง */
+body.dot-bg {
+  min-height: 100vh;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><circle cx='2' cy='2' r='1' /></svg>");
+  background-size: 20px 20px;
+  padding-top: 70px;
+  position: relative;
+}
+
+body.dot-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 120px;
+  pointer-events: none;
+}
+
+.container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+
+.center-text { text-align: center; }
+
+.center-text h1 {
+  font-size: 38px;
+  font-weight: 600;
+  color: #820000;
+  margin-bottom: 15px;
+}
+
+.center-text p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* ฟอร์มการแจ้ง */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-size: 20px;
+  font-weight: 500;
+  color: #444;
+}
+
+input[type="text"],
+input[list],
+.room,
+.desk {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 15px;
+  transition: .3s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #409eff;
+  box-shadow: 0 0 0 3px rgba(64,158,255,.2);
+}
+
+/* ปุ่มอัปโหลด */
+.upload-btn {
+  padding: 12px 15px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px dashed #bbb;
+  background: #f0f0f0;
+  color: #555;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.upload-btn:hover {
+  background: #e6f0ff;
+  color: #409eff;
+}
+
+/* ปุ่มส่งข้อมูล */
+button[type="submit"] {
+  background: #820000;
+  color: #fff;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button[type="submit"]:hover {
+  background: #09b729;
+}
+
+/* พื้นหลังป๊อปอัพ */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* กล่องป๊อปอัพ */
+.popup-content {
+  width: 95%;
+  max-width: 900px;
+  height: 85vh;
+  background: #fff;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+
+@keyframes popupScale {
+  from { transform: scale(.9); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+.popup-content h2 {
+  text-align: center;
+  font-weight: 600;
+}
+
+.popup-sub {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* ตารางข้อมูลในป๊อปอัพ */
+.popup-grid {
+  display: grid;
+  gap: 15px;
+}
+
+.popup-grid .row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  padding: 14px 18px;
+  background: #f4f6f9;
+  border-radius: 14px;
+  font-size: 16px;
+}
+
+.popup-grid .row.full {
+  grid-template-columns: 1fr;
+}
+
+.label {
+  font-weight: 500;
+  color: #444;
+}
+
+.value {
+  word-break: break-word;
+}
+
+/* รูปภาพในป๊อปอัพ */
+.popup-image {
+  margin-top: 15px;
+}
+
+.popup-image img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+/* ปุ่มในป๊อปอัพ */
+.popup-btn {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.popup-btn button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.confirm {
+  background: #860000;
+  color: #fff;
+}
+
+.cancel {
+  background: #eee;
+}
+
+/* ส่วนท้ายเว็บ */
+.footer {
+  background: #820000;
+  color: #fff;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid rgba(255,255,255,.2);
+  padding-top: 10px;
+}
+
+/* หนามือถือ */
+@media (max-width: 600px) {
+
+  .container {
+    margin: 0;
+    border-radius: 0;
+    padding: 24px 18px;
+  }
+
+  .center-text h1 {
+    font-size: 1.8rem;
+  }
+
+  label {
+    font-size: 1rem;
+  }
+
+  input,
+  .room,
+  .desk,
+  .upload-btn {
+    padding: 16px;
+    font-size: 1rem;
+  }
+
+  button[type="submit"] {
+    padding: 18px;
+    font-size: 1.1rem;
+  }
+
+  .popup {
+    align-items: flex-start;
+    padding: 20px 10px;
+  }
+
+  .popup-content {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .popup-grid .row {
+    grid-template-columns: 1fr;
+  }
+
+  .popup-btn {
+    flex-direction: column;
+  }
+}

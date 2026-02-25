@@ -1,0 +1,241 @@
+/* ฟอนต์และรีเซ็ต */
+* {
+  font-family: "Kanit", sans-serif;
+  margin: 0;
+}
+
+/* Navbar Header */
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+.logo-navbar-header {
+  width: 65px;
+  height: 65px;
+}
+
+.navbar-header ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-header li a {
+  color: #820000;
+  text-decoration: none;
+  padding: 8px 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar-header li a:hover {
+  background-color: #820000;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(130, 0, 0, 0.3);
+}
+
+
+/* =============================
+   ✅ Auth Forms: Login & Signup
+   ============================= */
+.form-container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 420px;
+  margin: 40px auto;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  border: 2px solid #82000022;
+}
+
+.form-container h2 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #820000;
+}
+
+.form-container label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 6px;
+  color: #333;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+.form-container input:focus {
+  border-color: #820000;
+  outline: none;
+  box-shadow: 0 0 5px rgba(130, 0, 0, 0.3);
+}
+
+.form-container .btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #820000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.form-container .btn:hover {
+  background-color: #a00000;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(130, 0, 0, 0.3);
+}
+
+.form-container .switch-form {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.form-container .switch-form a {
+  color: #820000;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.form-container .switch-form a:hover {
+  color: #a00000;
+  text-decoration: underline;
+}
+
+     .alert {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-family: 'Kanit', sans-serif;
+}
+.alert.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+.alert.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .form-container {
+    padding: 30px 20px;
+    margin: 30px 16px;
+  }
+
+  .form-container h2 {
+    font-size: 24px;
+  }
+
+  .form-container input,
+  .form-container .btn {
+    font-size: 15px;
+  }
+}
+
+
+/* Responsive: สำหรับมือถือ */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+    position: relative;
+    z-index: 1100;
+  }
+
+  .menu-toggle span,
+  .menu-toggle span::before,
+  .menu-toggle span::after {
+    display: block;
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    background-color: #820000;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .menu-toggle span {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .menu-toggle span::before {
+    content: '';
+    top: -8px;
+  }
+
+  .menu-toggle span::after {
+    content: '';
+    top: 8px;
+  }
+
+  .navbar-header ul {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    position: absolute;
+    top: 70px;
+    right: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 180px;
+    z-index: 1050;
+  }
+
+  .navbar-header ul.active {
+    display: flex;
+  }
+
+  .navbar-header li a {
+    padding: 12px 8px;
+    font-size: 1.1rem;
+    display: block;
+  }
+}
+
+/* ซ่อนเมนู toggle บน desktop */
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
+  }
+}
+
+

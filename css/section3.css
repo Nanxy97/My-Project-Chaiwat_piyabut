@@ -1,0 +1,72 @@
+.repair-status-section {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 24px;
+    margin: 30px auto;
+    max-width: 1200px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.section-header h2 {
+    font-size: 20px;
+    color: #333;
+}
+
+.sub-text {
+    font-size: 12px;
+    color: #888;
+}
+
+.repair-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.repair-table th,
+.repair-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.repair-table th {
+    background: #f9fafb;
+    color: #666;
+    font-weight: 500;
+}
+
+.loading {
+    text-align: center;
+    color: #999;
+}
+
+/* Badge สถานะ */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status-รอดำเนินการ {
+    background: #fff4e5;
+    color: #ff9800;
+}
+
+.status-กำลังดำเนินการ {
+    background: #e3f2fd;
+    color: #2196f3;
+}
+
+.status-เสร็จสิ้น {
+    background: #e8f5e9;
+    color: #4caf50;
+}

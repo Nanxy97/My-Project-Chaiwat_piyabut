@@ -1,0 +1,309 @@
+/* ===============================
+   BASE / RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Mitr", sans-serif;
+    font-size: 15px;
+    background: #f5f6f8;
+    color: #333;
+}
+
+body.dot-bg {
+    min-height: 100vh;
+    margin-top: 5rem;
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+.table-container {
+    max-width: 1300px;
+    margin: 30px auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+}
+
+.table-container h1 {
+    font-size: 26px;
+    color: #860000;
+    margin-bottom: 8px;
+}
+
+.table-container h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ffcc00;
+    margin-top: 6px;
+    border-radius: 3px;
+}
+
+.table-container p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* ===============================
+   FILTER BAR
+================================ */
+.filter-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+    padding: 16px;
+    background: #fafafa;
+    border-radius: 14px;
+    border: 1px solid #eee;
+}
+
+.filter-bar input,
+.filter-bar select {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.filter-bar input:focus,
+.filter-bar select:focus {
+    border-color: #ffcc00;
+    box-shadow: 0 0 0 3px rgba(255, 204, 0, .2);
+    outline: none;
+}
+
+/* ===============================
+   BUTTON SYSTEM
+================================ */
+.btn {
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    transition: .2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background: #ffcc00;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #f4b400;
+}
+
+.btn-success {
+    background: #10b981;
+    color: #fff;
+}
+
+.btn-success:hover {
+    background: #059669;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #e5e7eb;
+}
+
+.btn-secondary:hover {
+    background: #d1d5db;
+}
+
+/* ===============================
+   TABLE
+================================ */
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.report-table th {
+    text-align: left;
+    padding: 14px;
+    font-weight: 600;
+    font-size: 14px;
+    background: #f9fafb;
+    color: #555;
+}
+
+.report-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+.report-table tbody tr {
+    transition: .2s;
+}
+
+.report-table tbody tr:hover {
+    background: #fff8e6;
+}
+
+/* ===============================
+   STATUS
+================================ */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.status-pending {
+    background: #f59e0b;
+}
+
+.status-processing {
+    background: #3b82f6;
+}
+
+.status-completed {
+    background: #10b981;
+}
+
+/* select เปลี่ยนสถานะ */
+.status-select {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 13px;
+    background: #fff;
+}
+
+/* ===============================
+   NOTE BOX
+================================ */
+.note-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.admin-note-input {
+    width: 100%;
+    max-width: 240px;
+    min-height: 50px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    padding: 8px;
+    font-size: 13px;
+    resize: vertical;
+    background: #fafafa;
+}
+
+.admin-note-input:focus {
+    border-color: #ffcc00;
+    box-shadow: 0 0 0 3px rgba(255, 204, 0, .2);
+    outline: none;
+}
+
+/* ===============================
+   IMAGE
+================================ */
+.table-img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.table-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, .15);
+}
+
+/* control group สถานะ */
+.status-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.save-loading {
+    font-size: 12px;
+    color: #10b981;
+    opacity: 0;
+    transition: .2s;
+}
+
+.save-loading.show {
+    opacity: 1;
+}
+
+/* ===============================
+   MOBILE VIEW
+================================ */
+@media (max-width: 768px) {
+
+    .table-container {
+        padding: 18px;
+    }
+
+    .filter-bar {
+        flex-direction: column;
+    }
+
+    .report-table thead {
+        display: none;
+    }
+
+    .report-table,
+    .report-table tbody,
+    .report-table tr,
+    .report-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .report-table tr {
+        margin-bottom: 16px;
+        padding: 14px;
+        border-radius: 16px;
+        border: 1px solid #eee;
+        background: #fff;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, .05);
+    }
+
+    .report-table td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px dashed #eee;
+    }
+
+    .report-table td:last-child {
+        border-bottom: none;
+    }
+
+    .report-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #666;
+    }
+
+    .admin-note-input {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <link rel="stylesheet" href="css\navbar-admin.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo-area">
+            <button class="menu-toggle" id="menuOpen" aria-label="open menu">
+                <img src="img/menu-bar.png" width="30" height="30">
+            </button>
+
+            <button class="menu-close" id="menuClose" aria-label="close menu">
+                <img src="img/menu-close.png" width="30" height="30">
+            </button>
+
+
+            <a href="#" class="logo-link">
+                <img src="img/logo.png" width="70px" height="70px">
+                <span class="logo-text">สำหรับแอดมิน</span>
+            </a>
+        </div>
+
+        <nav class="main-nav" id="mainNav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="Dashboard_admin.php" class="nav-link">Dashboard</a></li>
+
+                <li class="nav-item"><a href="admin_reports.php" class="nav-link">ดูรายการแจ้งซ่อม</a></li>
+
+            </ul>
+        </nav>
+
+
+        
+
+        <div class="nav-overlay" id="navOverlay"></div>
+    </header>
+
+    <script src="js/navbar.js"></script>
+    <script src="./js/bell.js"></script>
+</body>
+
+
+</html>

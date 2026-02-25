@@ -1,0 +1,149 @@
+* {
+    font-family: "Mitr", sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Background ===== */
+body.dot-bg {
+    min-height: 100dvh; /* mobile safe */
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><circle cx='2' cy='2' r='1' /></svg>");
+    background-size: 20px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* สำคัญ */
+    padding: 20px 12px;
+}
+
+body.dot-bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    pointer-events: none;
+}
+
+/* ===== Card ===== */
+.container {
+    width: 100%;
+    max-width: 460px;
+    background: #ffffff;
+    padding: 28px 26px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Title ===== */
+.container h1 {
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+/* ===== Form ===== */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.form-control {
+    width: 100%; /* แก้จาก 70% */
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    transition: 0.2s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #ff9800;
+    box-shadow: 0 0 0 2px rgba(255, 152, 0, 0.15);
+}
+
+/* ===== Button ===== */
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #860000;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(255, 152, 0, 0.35);
+}
+
+/* ===== Alert ===== */
+.alert {
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.alert-danger {
+    background: #ffe5e5;
+    color: #c62828;
+    border-left: 5px solid #e53935;
+}
+
+.alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-left: 5px solid #43a047;
+}
+
+.alert-warning {
+    background: #fff8e1;
+    color: #ef6c00;
+    border-left: 5px solid #ff9800;
+}
+
+/* ===== Footer ===== */
+.container p {
+    margin-top: 18px;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #666;
+}
+
+.container a {
+    color: #ff9800;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+    .container {
+        padding: 22px 20px;
+    }
+
+    .container h1 {
+        font-size: 1.4rem;
+    }
+}

@@ -1,0 +1,199 @@
+/* ===============================
+   Base
+================================ */
+* {
+    font-family: "Mitr", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+body.dot-bg {
+    min-height: 100vh;
+    margin-top: 5rem;
+    background: #fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><circle cx='2' cy='2' r='1' /></svg>");
+    background-size: 20px 20px;
+}
+
+/* ===============================
+   Container
+================================ */
+.table-container {
+    max-width: 1500px;
+    margin: 30px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .08);
+}
+
+.table-container h1 {
+    font-size: 26px;
+    color: #860000;
+}
+
+.table-container p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.empty-box {
+    padding: 40px;
+    text-align: center;
+    color: #888;
+    background: #fafafa;
+    border-radius: 12px;
+}
+
+/* ===============================
+   Table
+================================ */
+.table-scroll {
+    overflow-x: auto;
+}
+
+.report-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+}
+
+.report-table th {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: 14px;
+    font-size: 13px;
+    color: #555;
+    background: #f9fafb;
+    border-bottom: 2px solid #eee;
+}
+
+.report-table td {
+    padding: 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.report-table tr:hover {
+    background: #fffdf5;
+}
+
+/* text overflow */
+.cell-detail {
+    max-width: 320px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #444;
+}
+
+/* ===============================
+   Status Badge
+================================ */
+.status-badge {
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.status-completed {
+    background: linear-gradient(135deg, #10b981, #047857);
+    color: #fff;
+}
+
+/* ===============================
+   Responsive (Mobile)
+================================ */
+@media (max-width: 1024px) {
+
+    .table-scroll {
+        overflow: visible;
+    }
+
+    .report-table {
+        min-width: unset;
+    }
+
+    .report-table thead {
+        display: none;
+    }
+
+    .report-table,
+    .report-table tbody,
+    .report-table tr,
+    .report-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .report-table tr {
+        margin-bottom: 16px;
+        padding: 14px;
+        border-radius: 14px;
+        border: 1px solid #eee;
+        background: #fff;
+    }
+
+    .report-table td {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px dashed #eee;
+    }
+
+    .report-table td:last-child {
+        border-bottom: none;
+    }
+
+    .report-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: #666;
+    }
+
+    .cell-detail {
+        white-space: normal;
+    }
+}
+
+/* thumbnail ในตาราง */
+.table-img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.table-img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .15);
+}
+
+#imgModal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+}
+
+.img-modal-bg {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+}
+
+#modalImg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    background: #fff;
+}

@@ -1,0 +1,78 @@
+* {
+  font-family: "Mitr", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #000000;
+  --secondary: #666666;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-image: url(../img/BG1.png);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+  max-width: 900px;
+  width: 90%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.left {
+  padding: 20px;
+}
+
+.container h1 {
+  font-size: 2rem;
+  color: #860000;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* 5. Style สำหรับ Paragraph (p) */
+.container p {
+  font-size: 1.1em;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* 6. Style สำหรับ ปุ่ม (Button) */
+.btn {
+  margin-top: 20px;
+}
+
+.btn-l button {
+  background: linear-gradient(135deg, #ff6b6b, #ee4c77);
+  /* ไล่สีสวยๆ */
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  /* ปุ่มมนๆ */
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* เพิ่ม Transition เพื่อความสวยงาม */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-l button:hover {
+  transform: translateY(-3px);
+  /* เลื่อนขึ้นเล็กน้อยเมื่อเมาส์วาง */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #ee4c77, #ff6b6b);
+  /* สลับสีเมื่อ hover */
+}
+
+/* 7. Link ภายในปุ่ม */
+.btn-l a {
+  text-decoration: none;
+  /* ลบขีดเส้นใต้ของลิงก์ */
+}

@@ -1,0 +1,143 @@
+* {
+    font-family: "Mitr", sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===============================
+   BACKGROUND
+================================ */
+body.dot-bg {
+    min-height: 100dvh;
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><circle cx='2' cy='2' r='1' /></svg>");
+    background-size: 20px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center; /* ✅ กลับมาตรงกลาง */
+    padding: 16px;
+}
+
+
+
+/* ===============================
+   CARD
+================================ */
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 42px 36px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ===============================
+   TITLE
+================================ */
+.container h1 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+/* ===============================
+   FORM GROUP
+================================ */
+.form-group {
+    margin-bottom: 1.1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.form-control:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.15);
+}
+
+/* ===============================
+   BUTTON
+================================ */
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background: #860000;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(134, 0, 0, 0.3);
+}
+
+/* ===============================
+   ALERTS
+================================ */
+.alert {
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+}
+
+.alert-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* ===============================
+   LINK
+================================ */
+.container p {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 0.9rem;
+}
+
+.container a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+        padding: 32px 20px; /* ⬅ ลด padding */
+        border-radius: 16px;
+    }
+}

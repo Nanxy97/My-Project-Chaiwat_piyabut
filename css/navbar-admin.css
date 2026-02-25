@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Sarabun", sans-serif;
+    margin-bottom: 5rem;
+}
+
+/* ===== HEADER ===== */
+.main-header {
+    height: 70px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    margin-bottom: 5rem;
+}
+
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* ปุ่ม hamburger */
+.menu-toggle,
+.menu-close {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: none;
+}
+
+.menu-toggle img,
+.menu-close img {
+    width: 28px;
+    height: 28px;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: #333;
+}
+
+.logo-link img {
+    height: 50px;
+    width: auto;
+    /* สำคัญมาก */
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.2;
+    max-width: 420px;
+}
+
+
+.main-nav {
+    display: flex;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-list hr {
+    display: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    background: #ffd500;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+}
+
+.user-icon img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+
+.bell-wrapper {
+    position: relative;
+    cursor: pointer;
+}
+
+.bell-icon {
+    font-size: 26px;
+}
+
+.bell-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    display: none;
+}
+
+
+.nav-notification {
+    position: relative;
+}
+
+.nav-notification button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.badge {
+    position: absolute;
+    top: -4px;
+    right: -6px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+.noti-dropdown {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .15);
+    display: none;
+    z-index: 999;
+}
+
+/* เอฟเฟกต์สั่น */
+@keyframes shake {
+    0% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(10deg);
+    }
+
+    50% {
+        transform: rotate(-10deg);
+    }
+
+    75% {
+        transform: rotate(10deg);
+    }
+
+    100% {
+        transform: rotate(0);
+    }
+}
+
+.bell-shake {
+    animation: shake 0.5s;
+}
+
+
+@media (max-width: 900px) {
+
+    .logo-text {
+        display: none;
+    }
+
+    .menu-close {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        position: fixed;
+        top: 0;
+        left: -260px;
+        width: 260px;
+        height: 100vh;
+        background: #fff;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+        padding-top: 80px;
+        transition: 0.3s;
+        z-index: 1200;
+    }
+
+    .main-nav.active {
+        left: 0;
+    }
+
+    .menu-close {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 0 20px;
+    }
+
+    .nav-list hr {
+        display: block;
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+    .nav-link {
+        width: 100%;
+        padding: 10px;
+    }
+
+    /* overlay */
+    .nav-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.4);
+        display: none;
+        z-index: 1100;
+    }
+
+    .nav-overlay.active {
+        display: block;
+    }
+}

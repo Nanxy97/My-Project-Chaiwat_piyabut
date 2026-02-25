@@ -1,0 +1,150 @@
+/* คอนเทนเนอร์หลัก */
+.modal-details-container {
+    font-family: 'Sarabun', sans-serif;
+    color: #334155;
+    padding: 5px;
+}
+
+/* ส่วนหัว: ชื่อผู้แจ้งและวันที่ */
+.detail-header {
+    background: linear-gradient(to right, #f8fafc, #ffffff);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 6px solid #3b82f6;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.label {
+    display: block;
+    font-size: 0.85rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* ส่วนข้อมูล Grid */
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.grid-item {
+    background: #ffffff;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #f1f5f9;
+    transition: all 0.2s;
+}
+
+.grid-item:hover {
+    border-color: #e2e8f0;
+    background: #f8fafc;
+}
+
+.grid-item b {
+    color: #64748b;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* สถานะ (Status Text) */
+.status-text {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #166534;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* ส่วนรายละเอียด (Full Text) */
+.detail-fulltext {
+    background: #fdf2f2; /* สีพื้นนวลๆ */
+    padding: 1.25rem;
+    border-radius: 12px;
+    border: 1px dashed #fecaca;
+    margin-bottom: 1.5rem;
+}
+
+.detail-fulltext label {
+    font-weight: 700;
+    color: #b91c1c;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.detail-fulltext p {
+    margin: 0;
+    white-space: pre-line; /* เว้นบรรทัดตามที่พิมพ์มา */
+    color: #475569;
+}
+
+/* รูปภาพ */
+.image-preview {
+    margin-top: 1rem;
+}
+
+.image-preview label {
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.image-preview img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 12px;
+    cursor: zoom-in;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border: 3px solid #fff;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.image-preview img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+.detail-footer {
+    border-top: 1px solid #f1f5f9;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.completion-date {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* สำหรับมือถือ */
+@media (max-width: 480px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+    .detail-row {
+        flex-direction: column;
+    }
+}
